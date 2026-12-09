@@ -5,7 +5,7 @@
 <h1 align="center">hoshinoQAQ</h1>
 
 <p align="center">
-  <b>AI Agent</b> · <b>Low-code</b>
+  <b>ML</b> · <b>DevOps</b>
 </p>
 
 <p align="center">
@@ -36,8 +36,8 @@
 <br/>
 
 <p align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=hoshinoQAQ&show_icons=true&rank_icon=github&theme=transparent&hide_border=true&title_color=6C7BEF&text_color=59627A&icon_color=8CB4FF&bg_color=00000000" alt="GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=hoshinoQAQ&layout=compact&theme=transparent&hide_border=true&title_color=6C7BEF&text_color=59627A&bg_color=00000000" alt="Top Languages" width="38%" />
+  <img src="https://gh-readme-stats.vercel.app/api?username=hoshinoQAQ&show_icons=true&rank_icon=github&theme=transparent&hide_border=true&title_color=6C7BEF&text_color=59627A&icon_color=8CB4FF&bg_color=00000000" alt="GitHub Stats" width="48%" />
+  <img src="https://gh-readme-stats.vercel.app/api/top-langs/?username=hoshinoQAQ&layout=compact&theme=transparent&hide_border=true&title_color=6C7BEF&text_color=59627A&bg_color=00000000" alt="Top Languages" width="38%" />
 </p>
 
 ---
@@ -45,7 +45,7 @@
 ## ✦ Contribution Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=hoshinoQAQ&bg_color=ffffff&color=59627a&line=8CB4FF&point=F7B7D9&area=true&area_color=CFE8FF&hide_border=true&custom_title=Recent%20Contribution%20Activity" alt="Activity Graph" width="100%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=hoshinoQAQ&theme=github" alt="Activity Summary" width="100%" />
 </p>
 
 ---
@@ -63,20 +63,20 @@
 ## ✦ Pinned Repository
 
 <p align="center">
-  <a href="https://github.com/hoshinoQAQ/LearnPilot">
-    <img src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=hoshinoQAQ&repo=LearnPilot&theme=transparent&hide_border=true&title_color=6C7BEF&text_color=59627A&icon_color=8CB4FF&bg_color=00000000" alt="LearnPilot repo" width="49%" />
+  <a href="https://github.com/hoshinoQAQ/ritsu">
+    <img src="https://gh-readme-stats.vercel.app/api/pin/?username=hoshinoQAQ&repo=ritsu&theme=transparent&hide_border=true&title_color=6C7BEF&text_color=59627A&icon_color=8CB4FF&bg_color=00000000" alt="ritsu repo" width="49%" />
   </a>
-  <a href="https://github.com/hoshinoQAQ/TwinForge">
-    <img src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=hoshinoQAQ&repo=TwinForge&theme=transparent&hide_border=true&title_color=6C7BEF&text_color=59627A&icon_color=8CB4FF&bg_color=00000000" alt="TwinForge repo" width="49%" />
+  <a href="https://github.com/hoshinoQAQ/promptfoo">
+    <img src="https://gh-readme-stats.vercel.app/api/pin/?username=hoshinoQAQ&repo=promptfoo&theme=transparent&hide_border=true&title_color=6C7BEF&text_color=59627A&icon_color=8CB4FF&bg_color=00000000" alt="promptfoo repo" width="49%" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/hoshinoQAQ/AniMate">
-    <img src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=hoshinoQAQ&repo=AniMate&theme=transparent&hide_border=true&title_color=6C7BEF&text_color=59627A&icon_color=8CB4FF&bg_color=00000000" alt="AniMate repo" width="49%" />
+  <a href="https://github.com/hoshinoQAQ/typescript-sdk">
+    <img src="https://gh-readme-stats.vercel.app/api/pin/?username=hoshinoQAQ&repo=typescript-sdk&theme=transparent&hide_border=true&title_color=6C7BEF&text_color=59627A&icon_color=8CB4FF&bg_color=00000000" alt="typescript-sdk repo" width="49%" />
   </a>
-  <a href="https://github.com/hoshinoQAQ/Noa">
-    <img src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=hoshinoQAQ&repo=Noa&theme=transparent&hide_border=true&title_color=6C7BEF&text_color=59627A&icon_color=8CB4FF&bg_color=00000000" alt="Noa repo" width="49%" />
+  <a href="https://github.com/hoshinoQAQ/pydantic-ai">
+    <img src="https://gh-readme-stats.vercel.app/api/pin/?username=hoshinoQAQ&repo=pydantic-ai&theme=transparent&hide_border=true&title_color=6C7BEF&text_color=59627A&icon_color=8CB4FF&bg_color=00000000" alt="pydantic-ai repo" width="49%" />
   </a>
 </p>
 
