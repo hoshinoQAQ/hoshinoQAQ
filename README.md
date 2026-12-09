@@ -1,11 +1,11 @@
 <p align="center">
-  <img src="./assets/images/banner-readme-v2.png" alt="hoshinoQAQ banner" width="100%" />
+  <img src="./assets/images/banner-readme-v3.png" alt="hoshinoQAQ banner" width="100%" />
 </p>
 
 <h1 align="center">hoshinoQAQ</h1>
 
 <p align="center">
-  <b>ML</b> · <b>DevOps</b>
+  <b>AI Agent</b> · <b>ML</b> · <b>DevOps</b>
 </p>
 
 <p align="center">
@@ -31,7 +31,7 @@
 
 ## ✦ About Me
 
-- A little clumsy with code, learning ML, IoT, K8s, and DevOps.
+- A little clumsy with code, learning AI agents, AI infra, ML, and DevOps.
 
 <br/>
 
@@ -98,7 +98,7 @@
 ---
 
 <p align="center">
-  <img src="./assets/images/quote-card.png" alt="quote card" width="86%" />
+  <img src="./assets/images/quote-card-v2.png" alt="quote card" width="86%" />
 </p>
 
 <p align="center">
