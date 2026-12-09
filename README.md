@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/images/banner-readme-v4.png" alt="hoshinoQAQ banner" width="100%" />
+  <img src="./assets/images/banner-readme-v5.png" alt="hoshinoQAQ banner" width="100%" />
 </p>
 
 <h1 align="center">hoshinoQAQ</h1>
@@ -31,7 +31,7 @@
 
 ## ✦ About Me
 
-- A little clumsy with code, learning ML, DevOps, AI infra, quant, and data analysis.
+- Learning ML, DevOps, AI infra, quant, and data analysis.
 
 <br/>
 
